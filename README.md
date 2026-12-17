@@ -8,6 +8,7 @@ Slides and code for the course.
 - `code/`: one Maven module per chapter
 - `exams/`: the mock exams, with a fillable answer sheet on the last page
 - `labs/`: short exercises: change one line until the program prints the goal
+- `study-guide/`: the official exam guide (`vmw-spring-professional-develop-exam-guide.pdf`) and a study guide for exam section 1, Spring Core (`spring_study_guide.pdf`)
 
 ## Running the code
 

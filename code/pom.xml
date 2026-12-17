@@ -13,5 +13,8 @@
         <module>ch1_2-wiring-beans</module>
         <module>ch1_3-scopes-lifecycle</module>
         <module>ch1_4-properties-profiles</module>
+        <module>ch2_1-proxies-aspects</module>
+        <module>ch2_2-jdbc-template</module>
+        <module>ch2_3-transactions</module>
     </modules>
 </project>

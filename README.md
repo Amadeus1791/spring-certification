@@ -8,7 +8,6 @@ Slides and code for the course.
 - `code/`: one Maven module per chapter
 - `exams/`: the mock exams, with a fillable answer sheet on the last page, and their answer keys (`..._Key.pdf`)
 - `labs/`: short exercises: change one line until the program prints the goal
-- `quizzes/`: the quizzes we solve together, questions and answers
 - `java/`: a Java SE 21 mock exam (1Z0-830), with an answer sheet on the last page
 - `study-guide/`: the official exam guide (`vmw-spring-professional-develop-exam-guide.pdf`) and a study guide for all six exam sections, with practice questions (`spring_study_guide.pdf`)
 
